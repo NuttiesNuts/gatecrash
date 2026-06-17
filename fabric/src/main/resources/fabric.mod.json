@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "gatecrash",
+  "version": "${version}",
+  "name": "Gatecrash",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/gatecrash/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "uk.sigma_co.fabric.GatecrashFabric"
+    ],
+    "client": [
+      "uk.sigma_co.fabric.client.GatecrashFabricClient"
+    ]
+  },
+  "mixins": [
+    "gatecrash.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
