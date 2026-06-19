@@ -29,10 +29,24 @@ repositories {
         name = 'NeoForged'
         url = 'https://maven.neoforged.net/releases'
     }
+    maven { //Lodestone
+        name = "BlameJared maven"
+        url = uri("https://maven.blamejared.com/")
+    }
+    maven { //Curios
+        name = "Curios maven"
+        url = uri("https://maven.theillusivec4.top/")
+    }
 }
 
 dependencies {
     neoForge "net.neoforged:neoforge:$rootProject.neoforge_version"
+
+    compileOnlyApi(("top.theillusivec4.curios:curios-neoforge:${project.curios_version}"))
+    runtimeOnly(("top.theillusivec4.curios:curios-neoforge:${project.curios_version}"))
+
+    compileOnlyApi(("team.lodestar.lodestone:lodestone:${project.minecraft_version}-${project.lodestone_version}"))
+    runtimeOnly(("team.lodestar.lodestone:lodestone:${project.minecraft_version}-${project.lodestone_version}"))
 
     common(project(path: ':common', configuration: 'namedElements')) { transitive = false }
     shadowBundle project(path: ':common', configuration: 'transformProductionNeoForge')

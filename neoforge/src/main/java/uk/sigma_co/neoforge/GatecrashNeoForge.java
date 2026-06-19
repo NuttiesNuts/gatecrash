@@ -7,7 +7,6 @@ import uk.sigma_co.Gatecrash;
 @Mod(Gatecrash.MOD_ID)
 public final class GatecrashNeoForge {
     public GatecrashNeoForge() {
-        // Run our common setup.
         Gatecrash.init();
     }
 }
