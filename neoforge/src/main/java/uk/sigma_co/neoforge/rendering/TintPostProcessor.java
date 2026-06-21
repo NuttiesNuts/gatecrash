@@ -22,4 +22,8 @@ public class TintPostProcessor extends PostProcessor {
     public void afterProcess() {
 
     }
+
+    static {
+        INSTANCE.setActive(false);
+    }
 }
