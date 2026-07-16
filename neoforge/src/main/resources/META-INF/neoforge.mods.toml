@@ -1,17 +1,19 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
 #issueTrackerURL = ""
-license = "Insert License Here"
+license = "MIT"
 
 [[mods]]
 modId = "gatecrash"
 version = "${version}"
 displayName = "Gatecrash"
-authors = "Me!"
+authors = "Nutties"
 description = '''
-This is an example description! Tell everyone what your mod is about!
+Cool and flashy abilities inspired by Yoru from Valorant.
+
+"I'll fight anybody. I'll fight everybody." - Yoru
 '''
-#logoFile = ""
+logoFile = ""
 
 [[dependencies.gatecrash]]
 modId = "neoforge"
@@ -24,6 +26,13 @@ side = "BOTH"
 modId = "minecraft"
 type = "required"
 versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.gatecrash]]
+modId = "lodestone"
+type = "required"
+versionRange = "[1.7.1,)"
 ordering = "NONE"
 side = "BOTH"
 
