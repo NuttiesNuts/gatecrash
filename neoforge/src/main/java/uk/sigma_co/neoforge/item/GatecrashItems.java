@@ -1,0 +1,19 @@
+package uk.sigma_co.neoforge.item;
+
+import net.minecraft.world.item.Item;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import uk.sigma_co.Gatecrash;
+
+public class GatecrashItems {
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Gatecrash.MOD_ID);
+
+    public static final DeferredItem<Item> BLINDSIDE = ITEMS.register("blindside",
+            () -> new BlindsideItem(new Item.Properties().stacksTo(16)));
+
+
+    public static void register(IEventBus eventBus) {
+        ITEMS.register(eventBus);
+    }
+}

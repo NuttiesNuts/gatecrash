@@ -1,9 +1,8 @@
 {
-	"format_version": "1.21.6",
-	"credit": "Made with Blockbench",
+	"format_version": "1.9.0",
+	"credit": "Nutties",
 	"textures": {
-		"0": "gatecrash:ability/blind",
-		"particle": "gatecrash:ability/blind"
+		"0": "gatecrash:item/blindside"
 	},
 	"elements": [
 		{
@@ -19,5 +18,14 @@
 				"down": {"uv": [6, 0, 4, 2], "texture": "#0"}
 			}
 		}
-	]
+	],
+	"display": {
+		"gui": {
+			"rotation": [144.74, -44.2, 168.81],
+			"scale": [2.45, 2.45, 2.45]
+		},
+		"head": {
+			"translation": [0, -2, -6.5]
+		}
+	}
 }
