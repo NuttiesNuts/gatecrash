@@ -2,7 +2,7 @@ package uk.sigma_co.neoforge.rendering;
 
 import net.minecraft.resources.ResourceLocation;
 import org.joml.Matrix4f;
-import team.lodestar.lodestone.systems.postprocess.PostProcessor;
+import team.lodestar.lodestone.modules.rendering.postprocess.PostProcessor;
 import uk.sigma_co.Gatecrash;
 
 public class TintPostProcessor extends PostProcessor {

@@ -5,9 +5,9 @@ import net.minecraft.world.phys.Vec3;
 public class Util {
 
     /**
-     * Source inspiration - https://stackoverflow.com/q/35504205
-     * Posted by JacoJazz
-     * Retrieved 2026-07-17, License - CC BY-SA 3.0
+     * <p> Source inspiration - https://stackoverflow.com/q/35504205
+     * <p> Posted by JacoJazz
+     * <p> Retrieved 2026-07-17, License - CC BY-SA 3.0
      * */
     public static Vec3 reflect(Vec3 vector, Vec3 normal) {
         double velocityDotProduct = vector.dot(normal);

@@ -51,7 +51,7 @@ dependencies {
 
     modImplementation("dev.emi:trinkets:${project.trinkets_version}")
 
-    modImplementation("maven.modrinth:lodestonelib:${project.minecraft_version}-${project.lodestone_version}-fabric")
+    //modImplementation("maven.modrinth:lodestonelib:${project.minecraft_version}-${project.lodestone_version}-fabric")
     modApi("org.ladysnake.cardinal-components-api:cardinal-components-base:6.1.0")
     modApi("org.ladysnake.cardinal-components-api:cardinal-components-entity:6.1.0")
 

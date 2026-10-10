@@ -2,7 +2,8 @@
 	"format_version": "1.9.0",
 	"credit": "Nutties",
 	"textures": {
-		"0": "gatecrash:item/blindside"
+		"0": "gatecrash:item/blindside",
+		"1": "gatecrash:item/outline"
 	},
 	"elements": [
 		{
@@ -16,6 +17,20 @@
 				"west": {"uv": [2, 2, 4, 4], "texture": "#0"},
 				"up": {"uv": [6, 4, 4, 2], "texture": "#0"},
 				"down": {"uv": [6, 0, 4, 2], "texture": "#0"}
+			}
+		},
+		{
+			"name": "cube_outline",
+			"from": [9.5, 9.5, 9.5],
+			"to": [6.5, 6.5, 6.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 7, 7]},
+			"faces": {
+				"north": {"uv": [2, 0, 4, 2], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [2, 2, 4, 4], "rotation": 180, "texture": "#1"},
+				"south": {"uv": [6, 2, 8, 4], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [0, 2, 2, 4], "rotation": 180, "texture": "#1"},
+				"up": {"uv": [6, 0, 4, 2], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [6, 4, 4, 2], "rotation": 180, "texture": "#1"}
 			}
 		}
 	],

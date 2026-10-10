@@ -7,7 +7,11 @@ public final class Gatecrash {
     public static void init() {
 
         /*  TODO
-            -
+            - Ultimate HUD warning near players
+            - Clone
+            - Sound Effects
          */
+        // DOING:
+        // Clone
     }
 }

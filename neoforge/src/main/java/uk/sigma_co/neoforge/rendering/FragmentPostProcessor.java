@@ -2,7 +2,7 @@ package uk.sigma_co.neoforge.rendering;
 
 import net.minecraft.resources.ResourceLocation;
 import org.joml.Matrix4f;
-import team.lodestar.lodestone.systems.postprocess.PostProcessor;
+import team.lodestar.lodestone.modules.rendering.postprocess.PostProcessor;
 import uk.sigma_co.Gatecrash;
 
 public class FragmentPostProcessor extends PostProcessor {
@@ -52,11 +52,6 @@ public class FragmentPostProcessor extends PostProcessor {
     public void afterProcess() {
     }
 
-    /**
-     * Triggers the effect and holds it for the given duration before fading out.
-     *
-     * @param seconds how long to stay at full brightness (e.g. 2.0f = 40 ticks)
-     */
     public void trigger(float seconds) {
         holdDuration = seconds;
         intensity = 0f;
