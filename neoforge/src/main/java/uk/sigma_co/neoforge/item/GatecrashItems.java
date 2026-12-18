@@ -12,6 +12,9 @@ public class GatecrashItems {
     public static final DeferredItem<Item> BLINDSIDE = ITEMS.register("blindside",
             () -> new BlindsideItem(new Item.Properties().stacksTo(16)));
 
+    public static final DeferredItem<Item> CLONE = ITEMS.register("clone",
+            () -> new CloneItem(new Item.Properties().stacksTo(8)));
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

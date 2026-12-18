@@ -18,6 +18,7 @@ allprojects {
             url = 'https://maven.parchmentmc.org'
         }
         maven { url = 'https://maven.blamejared.com/' }
+        maven { url 'https://maven.covers1624.net/' }
     }
 }
 
@@ -41,10 +42,24 @@ subprojects {
 
     loom {
         silentMojangMappingsLicense()
+
+        runs {
+            clientLogin {
+                client()
+                ideConfigGenerated true
+                mainClass.set 'net.covers1624.devlogin.DevLogin'
+
+                // The following changes depending on which loader this is being applied to
+                //programArgs '--launch_target', 'net.fabricmc.loader.impl.launch.knot.KnotClient' // Fabric
+                programArgs '--launch_target', 'cpw.mods.bootstraplauncher.BootstrapLauncher' // NeoForge
+            }
+        }
     }
 
     dependencies {
         minecraft "net.minecraft:minecraft:$rootProject.minecraft_version"
+
+        localRuntime 'net.covers1624:DevLogin:0.1.0.5'
 
         mappings loom.layered() {
             officialMojangMappings()

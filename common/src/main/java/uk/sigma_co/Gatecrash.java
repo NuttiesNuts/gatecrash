@@ -8,10 +8,12 @@ public final class Gatecrash {
 
         /*  TODO
             - Ultimate HUD warning near players
-            - Clone
+            - Mask
             - Sound Effects
+            - Clone Particle Effects
+            - Clone Movement
          */
         // DOING:
-        // Clone
+        // Mask
     }
 }

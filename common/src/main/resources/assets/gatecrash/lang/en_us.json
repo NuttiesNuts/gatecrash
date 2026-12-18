@@ -2,5 +2,7 @@
   "item.gatecrash.blindside": "Blindside",
   "entity.gatecrash.blindside": "Blindside",
 
+  "entity.gatecrash.clone": "Clone",
+
   "effect.gatecrash.dimensional_drift": "Dimensional Drift"
 }

@@ -14,4 +14,6 @@ public class Util {
         Vec3 reflectVector = new Vec3(vector.x() - 2 * velocityDotProduct * normal.x, vector.y() - 2 * velocityDotProduct * normal.y, vector.z() - 2 * velocityDotProduct * normal.z);
         return reflectVector;
     }
+
+
 }
