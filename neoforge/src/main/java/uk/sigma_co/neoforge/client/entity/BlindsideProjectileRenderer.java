@@ -9,7 +9,7 @@ import team.lodestar.lodestone.systems.rendering.rendeertype.LodestoneRenderType
 import team.lodestar.lodestone.systems.rendering.uniform.UniformData;
 import uk.sigma_co.Gatecrash;
 import uk.sigma_co.neoforge.client.GatecrashRenderTypeTokens;
-import uk.sigma_co.neoforge.client.RenderUtils;
+import uk.sigma_co.neoforge.rendering.RenderUtils;
 import uk.sigma_co.neoforge.entity.BlindsideProjectileEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
