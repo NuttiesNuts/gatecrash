@@ -1,11 +1,10 @@
-package uk.sigma_co.neoforge.client;
+package uk.sigma_co.neoforge.rendering;
 
 import com.mojang.blaze3d.vertex.*;
 import net.minecraft.util.*;
 import net.minecraft.world.entity.*;
 import team.lodestar.lodestone.helpers.*;
 import team.lodestar.lodestone.modules.core.easing.Easing;
-import team.lodestar.lodestone.systems.rendering.*;
 import team.lodestar.lodestone.systems.rendering.builder.WorldVFXBuilder;
 import team.lodestar.lodestone.systems.rendering.trail.*;
 

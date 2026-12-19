@@ -9,6 +9,7 @@ public final class Gatecrash {
         /*  TODO
             - Ultimate HUD warning near players
             - Mask
+            - Teleport ability
             - Sound Effects
             - Clone Particle Effects
             - Clone Movement
