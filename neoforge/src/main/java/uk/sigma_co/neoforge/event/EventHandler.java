@@ -14,12 +14,13 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import uk.sigma_co.Gatecrash;
 import uk.sigma_co.neoforge.client.entity.BlindsideProjectileModel;
 import uk.sigma_co.neoforge.client.entity.CloneDispatcherRenderer;
-import uk.sigma_co.neoforge.client.entity.CloneModel;
 import uk.sigma_co.neoforge.entity.CloneEntity;
 import uk.sigma_co.neoforge.entity.GatecrashEntities;
 import uk.sigma_co.neoforge.mob_effect.DimensionalDriftEffect;
 import uk.sigma_co.neoforge.networking.BlindData;
 import uk.sigma_co.neoforge.networking.ClientPayloadHandler;
+import uk.sigma_co.neoforge.networking.KeybindPressData;
+import uk.sigma_co.neoforge.networking.ServerPayloadHandler;
 import uk.sigma_co.neoforge.util.BlindUtil;
 
 @EventBusSubscriber(modid = Gatecrash.MOD_ID)
@@ -82,6 +83,11 @@ public class EventHandler {
                 BlindData.TYPE,
                 BlindData.STREAM_CODEC,
                 ClientPayloadHandler::handleDataOnMain
+        );
+        registrar.playToServer(
+                KeybindPressData.TYPE,
+                KeybindPressData.STREAM_CODEC,
+                ServerPayloadHandler::handleDataOnMain
         );
     }
 }

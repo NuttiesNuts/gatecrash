@@ -61,7 +61,6 @@ public class ClientGatecrashEvents {
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         while (CLONE_MAPPING.get().consumeClick()) {
-            System.out.println("keybind pressed");
             PacketDistributor.sendToServer(new KeybindPressData("clone"));
         }
     }
