@@ -2,7 +2,7 @@ modLoader = "javafml"
 loaderVersion = "[4,)"
 #issueTrackerURL = ""
 license = "MIT"
-
+iconFile ="icon.png"
 [[mods]]
 modId = "gatecrash"
 version = "${version}"

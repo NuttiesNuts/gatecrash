@@ -25,7 +25,9 @@ public class ServerPayloadHandler {
                     }
                     else if (data.ability().equals("rift")) {
                         MobEffectInstance instance = new MobEffectInstance(GatecrashEffects.DIMENSIONAL_DRIFT, 500, 0, false, false, true);
-                        player.addEffect(instance);
+                        if (!player.hasEffect(GatecrashEffects.DIMENSIONAL_DRIFT)) {
+                            player.addEffect(instance);
+                        }
                     }
                 });
             });

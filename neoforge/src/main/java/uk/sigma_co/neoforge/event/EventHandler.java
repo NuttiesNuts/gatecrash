@@ -27,15 +27,6 @@ import uk.sigma_co.neoforge.util.BlindUtil;
 public class EventHandler {
 
     @SubscribeEvent
-    public static void onEffectRemoved(MobEffectEvent.Expired event) {
-        DimensionalDriftEffect.onEffectEnd(event);
-    }
-    @SubscribeEvent
-    public static void onEffectRemoved(MobEffectEvent.Remove event) {
-        DimensionalDriftEffect.onEffectEnd(event);
-    }
-
-    @SubscribeEvent
     public static void registerLayers(EntityRenderersEvent.RegisterLayerDefinitions event) {
         event.registerLayerDefinition(BlindsideProjectileModel.LAYER_LOCATION, BlindsideProjectileModel::createBodyLayer);
     }

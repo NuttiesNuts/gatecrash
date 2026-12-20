@@ -14,6 +14,7 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import top.theillusivec4.curios.api.SlotContext;
 import top.theillusivec4.curios.api.client.ICurioRenderer;
+import uk.sigma_co.neoforge.mob_effect.GatecrashEffects;
 
 public class CuriosRenderer implements ICurioRenderer {
     @Override
@@ -21,8 +22,7 @@ public class CuriosRenderer implements ICurioRenderer {
         var client = Minecraft.getInstance();
 
         LivingEntity entity = slotContext.entity();
-
-        if (slotContext.entity() instanceof AbstractClientPlayer && renderLayerParent.getModel() instanceof PlayerModel playerModel) {
+        if (entity instanceof AbstractClientPlayer && renderLayerParent.getModel() instanceof PlayerModel playerModel) {
             poseStack.pushPose();
 
             playerModel.head.translateAndRotate(poseStack);
