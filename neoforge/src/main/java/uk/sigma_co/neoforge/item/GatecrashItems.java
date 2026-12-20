@@ -16,10 +16,6 @@ public class GatecrashItems {
     public static final DeferredItem<Item> MASK = ITEMS.register("mask",
             () -> new MaskItem(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
 
-    public static final DeferredItem<Item> CLONE = ITEMS.register("clone",
-            () -> new CloneItem(new Item.Properties().stacksTo(8)));
-
-
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

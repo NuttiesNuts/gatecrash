@@ -43,25 +43,35 @@ public class ClientGatecrashEvents {
     static final String id = Gatecrash.MOD_ID;
 
     /// Keybinds
-
     public static final Lazy<KeyMapping> CLONE_MAPPING = Lazy.of(() -> new KeyMapping(
             "key." + id + ".clone",
             KeyConflictContext.IN_GAME,
             InputConstants.Type.KEYSYM, // Default mapping is on the keyboard
-            GLFW.GLFW_KEY_G, // Default key
+            GLFW.GLFW_KEY_X, // Default key
+            "key.categories." + id + ".abilities" // Mapping will be in the custom category
+    ));
+
+    public static final Lazy<KeyMapping> DRIFT_MAPPING = Lazy.of(() -> new KeyMapping(
+            "key." + id + ".drift",
+            KeyConflictContext.IN_GAME,
+            InputConstants.Type.KEYSYM, // Default mapping is on the keyboard
+            GLFW.GLFW_KEY_R, // Default key
             "key.categories." + id + ".abilities" // Mapping will be in the custom category
     ));
 
     @SubscribeEvent
     public static void registerBindings(RegisterKeyMappingsEvent event) {
         event.register(CLONE_MAPPING.get());
+        event.register(DRIFT_MAPPING.get());
     }
 
-    /// Input logic
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         while (CLONE_MAPPING.get().consumeClick()) {
             PacketDistributor.sendToServer(new KeybindPressData("clone"));
+        }
+        while (DRIFT_MAPPING.get().consumeClick()) {
+            PacketDistributor.sendToServer(new KeybindPressData("rift"));
         }
     }
 }
